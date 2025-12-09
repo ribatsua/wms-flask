@@ -1,0 +1,7 @@
+Flask==2.3.3
+waitress==2.1.2
+qrcode==7.4.2
+Pillow==10.0.1
+pygame==2.5.2
+opencv-python==4.8.1.78
+pyzbar==0.1.9
